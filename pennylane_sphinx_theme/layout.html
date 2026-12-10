@@ -18,10 +18,18 @@
             },
         }
 
-    A plain string is also accepted and is shown as the banner text. Nothing is
-    rendered when the option is unset. #}
+    A plain string is also accepted and is shown as the banner text. When the
+    option is unset, the default newsletter banner below is shown; set it to
+    False to hide the banner. #}
 {%- block header -%}
   {%- set banner = theme_announcement_banner %}
+  {%- if banner == "" %}
+  {%- set banner = {
+        "text": "Something big is coming to PennyLane →",
+        "link_text": "Subscribe to our newsletter",
+        "href": "https://bit.ly/4AFto3M",
+      } %}
+  {%- endif %}
   {%- if banner %}
   {%- if banner is string %}{% set banner = {"text": banner} %}{% endif %}
   {#- The inherited navbar is `position: fixed; top: 0`, and several other

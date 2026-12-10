@@ -3,7 +3,8 @@
 ### Features
 
 - Add an `announcement_banner` theme option that pins a banner, with an optional badge and link,
-  above the navigation bar. The banner is hidden unless the option is set.
+  above the navigation bar. By default it shows a newsletter sign-up banner; set the option to
+  `False` to hide it.
 
 ### Contributors
 
