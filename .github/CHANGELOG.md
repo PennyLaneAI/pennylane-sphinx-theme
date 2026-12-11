@@ -1,8 +1,18 @@
 ## Release 0.35.0 (development release)
 
+### Features
+
+- Add a website-style announcement banner below the navigation bar, with responsive
+  wrapping and session dismissal. Edit campaign content in `announcements.py`, following
+  the coach mark workflow, with optional expiry and project-specific `announcement_banner`
+  overrides. The default campaign promotes newsletter sign-up; set the option to `False`
+  to hide it. All banner rendering and layout integration live in PennyLane Sphinx Theme.
+
 ### Contributors
 
 This release contains contributions from (in alphabetical order):
+
+Isaac De Vlugt
 
 ## Release 0.34.0 (current release)
 

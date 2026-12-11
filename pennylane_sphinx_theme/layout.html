@@ -4,5 +4,15 @@
   <link rel="icon" type="image/x-icon" href="{{ pathto('_static/favicon.ico', 1) }}">
   <link rel="shortcut icon" type="image/x-icon" href="{{ pathto('_static/favicon.ico', 1) }}">
   {{ super() }}
+  <link rel="stylesheet" href="{{ pathto('_static/announcement.css', 1) }}">
 {%- endblock %}
 
+{%- block header %}
+  {{ super() }}
+  {% include "announcement.html" %}
+{%- endblock %}
+
+{%- block footer %}
+  {{ super() }}
+  <script src="{{ pathto('_static/announcement.js', 1) }}"></script>
+{%- endblock %}
