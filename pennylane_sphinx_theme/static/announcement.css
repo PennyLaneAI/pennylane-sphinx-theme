@@ -1,0 +1,90 @@
+:root {
+  --pl-banner-height: 0px;
+  --pl-navbar-height: 50px;
+}
+
+.pennylane-announcement {
+  position: fixed;
+  top: var(--pl-navbar-height);
+  left: 0;
+  width: 100%;
+  padding: 12px 0;
+  background: #0074e0;
+  color: #fff;
+  text-align: center;
+  font-family: sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  box-sizing: border-box;
+  box-shadow: 0 5px 13px rgba(0, 0, 0, 0.2);
+  /* Under the inherited navbar, menus and coach marks; above document content. */
+  z-index: 2500;
+}
+
+.pennylane-announcement[hidden] { display: none; }
+.pennylane-announcement__inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+.pennylane-announcement__inner p {
+  margin: 0;
+  padding: 0 64px 0 16px;
+  color: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  overflow-wrap: anywhere;
+}
+.pennylane-announcement a,
+.pennylane-announcement a:visited,
+.pennylane-announcement a:hover,
+.pennylane-announcement a:focus {
+  color: #fff;
+  text-decoration: underline;
+}
+.pennylane-announcement a:hover,
+.pennylane-announcement a:focus { text-underline-offset: 2px; }
+.pennylane-announcement__close {
+  position: absolute;
+  right: 16px;
+  display: flex;
+  align-items: flex-start;
+  padding: 0;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #fff;
+  font-size: 30px;
+  line-height: 36px;
+  cursor: pointer;
+}
+.pennylane-announcement__close:hover { color: #000; }
+.pennylane-announcement__close:focus-visible {
+  border-color: #fff;
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Scope adjustments to a visible banner, preserving inherited layout otherwise. */
+.pl-banner-visible .container-wrapper {
+  margin-top: calc(var(--pl-navbar-height) + var(--pl-banner-height));
+}
+.pl-banner-visible #left-column {
+  height: calc(100% - var(--pl-navbar-height) - var(--pl-banner-height));
+  min-height: calc(100% - var(--pl-navbar-height) - var(--pl-banner-height));
+}
+.pl-banner-visible .localtoc-container {
+  margin-top: var(--pl-banner-height);
+  max-height: max(0px, calc(100vh - 140px - var(--pl-banner-height)));
+}
+/* The inherited script switches the TOC to absolute at the footer. */
+.pl-banner-visible .localtoc-container[style*="position: absolute"] { margin-top: 0; }
+.pl-banner-visible .up-button { top: calc(132px + var(--pl-banner-height)); }
+/* Independent translate leaves the coach mark's entrance transform intact. */
+.pl-banner-visible .CoachMark { translate: 0 var(--pl-banner-height); }
+
+@media (max-width: 1323.98px) {
+  :root { --pl-navbar-height: 54px; }
+}

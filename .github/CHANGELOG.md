@@ -2,9 +2,11 @@
 
 ### Features
 
-- Add an `announcement_banner` theme option that pins a banner, with an optional badge and link,
-  above the navigation bar. By default it shows a newsletter sign-up banner; set the option to
-  `False` to hide it.
+- Add a website-style announcement banner below the navigation bar, with responsive
+  wrapping and session dismissal. Edit campaign content in `announcements.py`, following
+  the coach mark workflow, with optional expiry and project-specific `announcement_banner`
+  overrides. The default campaign promotes newsletter sign-up; set the option to `False`
+  to hide it. All banner rendering and layout integration live in PennyLane Sphinx Theme.
 
 ### Contributors
 

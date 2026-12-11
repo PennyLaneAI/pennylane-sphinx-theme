@@ -1,0 +1,14 @@
+{# Content is maintained in announcements.py; rendering stays campaign-independent. #}
+{% set banner = theme_announcement_banner %}
+{% if banner and banner.get('enabled', True) and banner.get('body') %}
+<div id="pennylane-banner" class="pennylane-announcement" role="region"
+     aria-label="Announcement" hidden
+     {% if banner.get('expiryDateTime') %}data-expiry-datetime="{{ banner.expiryDateTime|e }}"{% endif %}>
+  <div class="pennylane-announcement__inner">
+    <p>{% for part in banner.body %}{% if part is string %}{{ part|e }}{% elif part.type == 'link' %}<a href="{{ part.href|e }}"{% if part.get('isExternal') %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ part.text|e }}</a>{% endif %}{% endfor %}</p>
+    <button type="button" class="pennylane-announcement__close" aria-label="Close banner">
+      <i class="bx bx-x" aria-hidden="true"></i>
+    </button>
+  </div>
+</div>
+{% endif %}
