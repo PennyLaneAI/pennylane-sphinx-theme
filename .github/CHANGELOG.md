@@ -1,4 +1,4 @@
-## Release 0.35.0 (development release)
+## Release 0.35.0 (current release)
 
 ### Features
 
@@ -14,7 +14,7 @@ This release contains contributions from (in alphabetical order):
 
 Isaac De Vlugt
 
-## Release 0.34.0 (current release)
+## Release 0.34.0
 
 ### Improvements
 
