@@ -5,6 +5,7 @@
 - Disable the default newsletter announcement banner by clearing its content in
   `announcements.py`. Projects can still enable a custom banner through the
   `announcement_banner` theme option.
+  [(#194)](https://github.com/PennyLaneAI/pennylane-sphinx-theme/pull/194)
 
 ### Contributors
 
