@@ -1,5 +1,11 @@
 ## Release 0.36.0 (development release)
 
+### Improvements
+
+- Disable the default newsletter announcement banner by clearing its content in
+  `announcements.py`. Projects can still enable a custom banner through the
+  `announcement_banner` theme option.
+
 ### Contributors
 
 This release contains contributions from (in alphabetical order):

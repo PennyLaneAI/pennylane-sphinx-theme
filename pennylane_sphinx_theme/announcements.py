@@ -7,14 +7,7 @@ sites when a campaign is shared; publishing docs changes requires a rebuild.
 
 ANNOUNCEMENT_BANNER = {
     "enabled": True,
-    "body": [
-        "Something big is coming to PennyLane → ",
-        {
-            "type": "link",
-            "text": "Subscribe to our newsletter",
-            "href": "https://bit.ly/4AFto3M",
-        },
-    ],
+    "body": [],
     # Optional expiryDateTime: an ISO 8601 timestamp including its timezone.
 }
 
