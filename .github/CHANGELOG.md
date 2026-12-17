@@ -1,3 +1,9 @@
+## Release 0.37.0 (development release)
+
+### Contributors
+
+This release contains contributions from (in alphabetical order):
+
 ## Release 0.36.0 (current release)
 
 ### Improvements
